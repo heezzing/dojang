@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
 </p>
 
-국민 AI 빌더 챌린지 2026 **대상** · 5인 팀 · 2026.10.3 하루
+국민대 AI 빌더 챌린지 2026 **대상** · 5인 팀 · 2026.10.3 하루
 
 <p align="center">
   <picture>
